@@ -165,6 +165,24 @@ Leader key: `Space`
 
 ---
 
+## Debugging (nvim-dap)
+
+| Key | Mode | Action |
+|-----|------|--------|
+| `<F5>` | Normal | Start (attach) / continue |
+| `<F6>` | Normal | Stop debugging |
+| `<F7>` | Normal | Toggle debug UI |
+| `<F10>` | Normal | Step over |
+| `<F11>` | Normal | Step into |
+| `<F12>` | Normal | Step out |
+| `<leader>b` | Normal | Toggle breakpoint |
+| `<leader>B` | Normal | Conditional breakpoint |
+| `<leader>?` | Normal / Visual | Evaluate expression under cursor / selection |
+
+> Kotlin: start the app with `./gradlew run --debug-jvm` (or `test --debug-jvm`), then press `<F5>` to attach on port 5005.
+
+---
+
 ## Completion (nvim-cmp)
 
 | Key | Mode | Action |
