@@ -28,6 +28,7 @@ Leader key: `Space`
 |-----|------|--------|
 | `<leader>sv` | Normal | Split window vertically |
 | `<leader>sh` | Normal | Split window horizontally |
+| `<leader>sx` | Normal | Close current split |
 
 ### Tabs
 

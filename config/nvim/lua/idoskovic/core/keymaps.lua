@@ -58,6 +58,7 @@ vim.keymap.set('v', '<leader>d', 'y`>p', { desc = 'Duplicate selected lines' })
 -- Splits
 vim.keymap.set('n', '<leader>sv', '<cmd>vsplit<CR>', { desc = '[S]plit window [v]ertically' })
 vim.keymap.set('n', '<leader>sh', '<cmd>split<CR>', { desc = '[S]plit window [h]orizontally' })
+vim.keymap.set('n', '<leader>sx', '<cmd>close<CR>', { desc = '[S]plit close ([x])' })
 
 -- Tabs
 vim.keymap.set('n', '<leader>tn', '<cmd>tabnew<CR>', { desc = '[T]ab [n]ew' })
