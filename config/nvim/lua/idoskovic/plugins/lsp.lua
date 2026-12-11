@@ -1,6 +1,6 @@
--- LSP for Go and Bash, using the Neovim 0.11+ vim.lsp.config / vim.lsp.enable API.
+-- LSP for Go, Bash and Kotlin, using the Neovim 0.11+ vim.lsp.config / vim.lsp.enable API.
 -- nvim-lspconfig only provides the default server configs; mason installs the binaries.
-local servers = { "gopls", "bashls" }
+local servers = { "gopls", "bashls", "kotlin_lsp" }
 
 return {
   {
