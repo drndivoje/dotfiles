@@ -1,16 +1,7 @@
--- Debugging (nvim-dap). Kotlin: attach to a JVM started with JDWP on port 5005,
+-- Debugging (nvim-dap): shared UI and keymaps. Java adapters live in plugins/java.lua.
+-- Kotlin: attach to a JVM started with JDWP on port 5005,
 -- e.g. `./gradlew run --debug-jvm` or `./gradlew test --debug-jvm`.
 -- The adapter (kotlin-debug-adapter) is installed through mason.
-local function ensure_installed(name)
-  local registry = require("mason-registry")
-  registry.refresh(function()
-    local ok, pkg = pcall(registry.get_package, name)
-    if ok and not pkg:is_installed() then
-      pkg:install()
-    end
-  end)
-end
-
 return {
   {
     "mfussenegger/nvim-dap",
@@ -23,7 +14,7 @@ return {
       local dap = require("dap")
       local dapui = require("dapui")
 
-      ensure_installed("kotlin-debug-adapter")
+      require("idoskovic.mason_install").ensure_installed({ "kotlin-debug-adapter" })
 
       dap.adapters.kotlin = {
         type = "executable",

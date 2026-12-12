@@ -180,6 +180,22 @@ Leader key: `Space`
 | `<leader>?` | Normal / Visual | Evaluate expression under cursor / selection |
 
 > Kotlin: start the app with `./gradlew run --debug-jvm` (or `test --debug-jvm`), then press `<F5>` to attach on port 5005.
+>
+> Java: `<F5>` offers "Launch <MainClass>" for every main class, plus "Attach to JVM (localhost:5005)".
+
+---
+
+## Java (jdtls, active in Java buffers)
+
+| Key | Mode | Action |
+|-----|------|--------|
+| `<leader>jt` | Normal | Debug nearest test method |
+| `<leader>jT` | Normal | Debug whole test class |
+| `<leader>jo` | Normal | Organize imports |
+| `<leader>jv` | Normal / Visual | Extract variable |
+| `<leader>jm` | Visual | Extract method |
+
+> The LSP keys above (`gd`, `K`, `gr`, …) also work in Java, including into dependency and JDK classes (opens sources or decompiled code).
 
 ---
 
