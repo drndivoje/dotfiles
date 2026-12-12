@@ -6,6 +6,9 @@ vim.opt.autoindent = true -- Auto-indent new lines
 vim.opt.smartindent = true -- Smart auto-indenting on new lines 
 
 vim.opt.tabstop = 4 -- Number of spaces that a <Tab> counts for
+vim.opt.shiftwidth = 4 -- Spaces per indent level (>>, <<, auto-indent)
+vim.opt.softtabstop = 4 -- <Tab>/<BS> in insert mode move by 4 columns
+vim.opt.expandtab = true -- Insert spaces instead of tab characters
 
 vim.opt.swapfile = false -- No swap files
 vim.opt.backup = false -- No backup files

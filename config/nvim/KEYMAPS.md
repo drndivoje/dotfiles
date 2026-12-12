@@ -158,7 +158,7 @@ Leader key: `Space`
 | `K` | Normal | Hover documentation |
 | `<leader>rn` | Normal | Rename symbol |
 | `<leader>ca` | Normal / Visual | Code action |
-| `<leader>f` | Normal | Format file |
+| `<leader>cf` | Normal | Format file |
 | `[d` | Normal | Previous diagnostic |
 | `]d` | Normal | Next diagnostic |
 | `<leader>d` | Normal | Open diagnostic float |
@@ -209,6 +209,18 @@ Leader key: `Space`
 | `<S-Tab>` | Insert / Select | Previous item / jump back in snippet |
 | `<C-d>` | Insert | Scroll docs up |
 | `<C-f>` | Insert | Scroll docs down |
+
+### Auto-pairs (nvim-autopairs, all languages)
+
+| Key | Mode | Action |
+|-----|------|--------|
+| `(` `[` `{` `"` `'` `` ` `` | Insert | Insert the closing pair too |
+| closing char | Insert | Jump over an auto-inserted closing char |
+| `<BS>` | Insert | Delete both chars of an empty pair |
+| `<CR>` | Insert | Between `{}`: open an indented block |
+| `<M-e>` | Insert | Fast wrap: wrap the next word/expression in the pair |
+
+> Accepting a function/method completion also inserts `(`.
 
 ---
 
